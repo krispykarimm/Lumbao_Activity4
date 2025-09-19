@@ -1,0 +1,224 @@
+@font-face {
+    font-family: 'WritingFont';
+    src: url("./Quicksand/Quicksand-VariableFont_wght.ttf");
+}
+
+header { 
+    font-family: 'WritingFont';
+    text-align: center;
+}
+
+body {
+    font-family: 'WritingFont', 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    background-color: rgb(242, 242, 242);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+  }
+
+h3 {
+    position: relative;
+    top: 220px;
+    right: 130px;
+    text-align: justify;
+}
+
+
+.PillButton1 {
+    color: aliceblue;
+    background-color: rgb(79, 149, 219);
+    font-size: 20px;
+    font-family: 'WritingFont';
+    font-weight: 700;
+    padding: 0.5em 1em;
+    border-radius: 2.5em;
+    border: none;
+    top: 550px;
+    position: fixed;
+}
+
+.PillButton1:hover {
+    background-color: rgba(70, 132, 194, 0.514) ;
+    cursor: pointer;
+}
+
+.PillButton2 {
+    color: aliceblue;
+    background-color: rgb(79, 149, 219);
+    font-size: 18px;
+    font-family: 'WritingFont';
+    font-weight: 700;
+    padding: 0.5em 1em;
+    border-radius: 2.5em;
+    border: none;
+    position: fixed;
+}
+
+.PillButton2:hover {
+    background-color: rgba(70, 132, 194, 0.514) ;
+    cursor: pointer;
+}
+
+.IconButton1 {
+    font-size: 40px;
+    position: fixed;
+    bottom: 60px;
+    right: 670px;
+    display: inline-flex;
+    padding: 3px;
+    border: none;
+    cursor: pointer;
+}
+
+.IconButton1:hover {
+    opacity: 1;
+    text-shadow: 0 0 1px rgba(240, 235, 235, 0.829)
+}
+
+.IconButton2 {
+    font-size: 40px;
+    position: fixed;
+    bottom: 60px;
+    right: 600px;
+    display: inline-flex;
+    padding: 3px;
+    border: none;
+    cursor: pointer;
+}
+
+.CopyPasteButton {
+    position: fixed;
+    bottom: 53px;
+    right: 270px;
+    display: inline-flex;
+    padding: 2px;
+    font-size: 40px;
+    border: none;
+}
+
+
+.Email {
+    position: fixed;
+    padding: 5px;
+    font-size: 23px;
+    font-family: 'WritingFont';
+    font-weight: 700;
+    border-radius: 0.7em;
+    bottom: 63px;
+    right: 320px;
+}
+
+
+.Name {
+    position: fixed;
+    font-size: 70px;
+    left: 700px;
+    top: 150px;
+    font-weight: 400;
+}
+
+.Status {
+    position: fixed;
+    font-size: 30px;
+    left: 860px;
+    top: 140px;
+}
+
+header {
+    color: aliceblue;
+}
+
+
+img {
+    float: left;
+    width: 900px;
+    height: 600px;
+}
+
+.img_deg {
+    position: relative;
+    right: 100px;
+    top: 20px;
+}
+
+.circle {
+    position: fixed;
+    left: 80px;
+    top: 100px;
+    width: 500px;
+    height: 500px;
+    z-index: -1;
+}
+
+.DesignRectangle {
+    position: fixed;
+    width: 100px;
+    height: 300px;
+    top: 200px;
+    right: 75px;
+}
+
+.BackroundDesign {
+    z-index: -1;
+    position: fixed;
+    width: 1350px;
+    height: 650px;
+
+}
+
+.Picture1 {
+    position: fixed;
+    height: 170px;
+    width: 300px;
+    border: 10px solid ;
+    border-color: rgb(21, 87, 126);
+    border-radius: 2.5em;
+    top: 120px;
+    left: 130px;
+}
+
+.Picture2 {
+    position: fixed;
+    height: 170px;
+    width: 300px;
+    border: 10px solid ;
+    border-color: rgb(21, 87, 126);
+    border-radius: 2.5em;
+    top: 120px;
+    left: 540px;
+}
+
+.Picture3 {
+    position: fixed;
+    height: 250px;
+    width: 250px;
+    border: 10px solid ;
+    border-color: rgb(21, 87, 126);
+    border-radius: 2.5em;
+    top: 55px;
+    right: 150px;
+}
+
+.Work1 {
+    position: fixed;
+    font-size: 25px;
+    left: 110px;
+    top: 320px;
+}
+
+.Work2 {
+    position: fixed;
+    font-size: 25px;
+    left: 540px;
+    top: 320px;
+}
+
+.Work3 {
+    position: fixed;
+    font-size: 25px;
+    left: 920px;
+    top: 320px;
+}
+
+
