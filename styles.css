@@ -109,6 +109,16 @@ h3 {
     right: 320px;
 }
 
+.PhoneNumber {
+    position: fixed;
+    padding: 5px;
+    font-size: 23px;
+    font-family: 'WritingFont';
+    font-weight: 700;
+    border-radius: 0.7em;
+    bottom: 63px;
+    right: 5px;
+}
 
 .Name {
     position: fixed;
